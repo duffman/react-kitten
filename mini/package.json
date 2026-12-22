@@ -1,0 +1,20 @@
+{
+  "name": "@react-kitten/mini",
+  "version": "0.1.0",
+  "description": "A small decorator-based application framework for Bun: DI, modules, plugins, lifecycle and events",
+  "type": "module",
+  "private": true,
+  "module": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "example": "bun run examples/todo.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.6.0"
+  }
+}
